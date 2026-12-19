@@ -1,28 +1,26 @@
-### Olá, eu sou o Fellipe
+### Hi, I'm Fellipe
 
-Doutorando em Engenharia de Materiais na Rede Temática em Engenharia de Materiais (REDEMAT) da Universidade Federal de Ouro Preto (UFOP), com bolsa CAPES, e pesquisador no **The Nanoscale Physics Group**, sob orientação do Prof. Matheus J. S. Matos e coorientação do Prof. Bruno R. de Carvalho.
+PhD student in Materials Engineering at the Thematic Network in Materials Engineering (REDEMAT), Federal University of Ouro Preto (UFOP), Brazil, with a CAPES scholarship, and researcher at **The Nanoscale Physics Group**, advised by Prof. Matheus J. S. Matos and co-advised by Prof. Bruno R. de Carvalho.
 
-*PhD student in Materials Engineering (REDEMAT/UFOP, Brazil) working on first-principles modeling of 2D materials and Raman spectra simulation.*
+#### Research
 
-#### Pesquisa
+- Theoretical and computational modeling of two-dimensional materials, nanomaterials and semiconductor nanostructures
+- Boron-doped graphene: effects of dopant concentration and configuration on electronic and vibrational properties
+- Tellurium nanowires: structural, electronic and vibrational properties
+- Simulation of Raman spectra
 
-- Modelagem teórico-computacional de materiais bidimensionais, nanomateriais e nanoestruturas semicondutoras
-- Grafeno dopado com boro: efeitos da concentração e da configuração dos dopantes nas propriedades eletrônicas e vibracionais
-- Nanofios de telúrio: propriedades estruturais, eletrônicas e vibracionais
-- Simulação de espectros Raman
+#### Tools
 
-#### Ferramentas
+Density Functional Theory (DFT) · VASP · Quantum ESPRESSO
 
-Teoria do Funcional da Densidade (DFT) · VASP · Quantum ESPRESSO
+#### Education
 
-#### Formação
-
-- Doutorado em Engenharia de Materiais, REDEMAT/UFOP (2026 – atual)
-- Mestrado em Ciências – Física de Materiais, FIMAT/UFOP (2025 – 2026)
-- Licenciatura em Física, IFMG – Campus Ouro Preto (2020 – 2025)
+- PhD in Materials Engineering, REDEMAT/UFOP (2026 – present)
+- MSc in Sciences – Materials Physics, FIMAT/UFOP (2025 – 2026)
+- Teaching degree (Licenciatura) in Physics, Federal Institute of Minas Gerais (IFMG), Ouro Preto Campus (2020 – 2025)
 
 #### Links
 
 - ORCID: [0009-0004-6208-0728](https://orcid.org/0009-0004-6208-0728)
-- Currículo Lattes: [lattes.cnpq.br/2185019959111136](http://lattes.cnpq.br/2185019959111136)
+- Lattes CV: [lattes.cnpq.br/2185019959111136](http://lattes.cnpq.br/2185019959111136)
 - LinkedIn: [in/fellipesant](https://www.linkedin.com/in/fellipesant)
